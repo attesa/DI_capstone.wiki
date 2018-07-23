@@ -1,1 +1,1 @@
-saaaaaaa
+[[images/cap_1.png]]
